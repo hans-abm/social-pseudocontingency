@@ -1,0 +1,4 @@
+ed,threshold,healthy_food_crossing
+low,25.0,
+mid,25.0,0.7
+high,25.0,0.6

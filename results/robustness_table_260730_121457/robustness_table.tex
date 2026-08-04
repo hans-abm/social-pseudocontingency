@@ -1,0 +1,22 @@
+\begin{table}[h]
+\centering
+\caption{Model fit across network topologies and food environments. Summed KS is the total KS statistic across all three education groups at the calibrated $\hat{\beta}$ and $\hat{\kappa}$; mean held-out KS is averaged across the three leave-one-group-out folds.}
+\label{tab:robustness}
+\begin{tabular}{llcccc}
+\toprule
+Network & Food environment & $\hat{\beta}$ & $\hat{\kappa}$ & Summed KS & Mean held-out KS \\
+\midrule
+\multirow{2}{*}{Homophily} & Stratified & 6.00 & 0.30 & 0.369 & 0.128 \\
+ & Non-stratified & 3.00 & 1.00 & 0.576 & 0.192 \\
+\cmidrule(lr){1-6}
+\multirow{2}{*}{Scale-free} & Stratified & 6.00 & 0.30 & 0.399 & 0.150 \\
+ & Non-stratified & 3.00 & 1.00 & 0.533 & 0.178 \\
+\cmidrule(lr){1-6}
+\multirow{2}{*}{Small-world} & Stratified & 6.00 & 0.30 & 0.449 & 0.194 \\
+ & Non-stratified & 3.00 & 1.00 & 0.435 & 0.145 \\
+\cmidrule(lr){1-6}
+\multirow{2}{*}{Random} & Stratified & 7.00 & 0.00 & 0.866 & 0.303 \\
+ & Non-stratified & 3.00 & 0.00 & 1.254 & 0.418 \\
+\bottomrule
+\end{tabular}
+\end{table}
