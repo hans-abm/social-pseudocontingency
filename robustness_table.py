@@ -26,7 +26,7 @@ FOODS = [('Stratified', None), ('Non-stratified', 0.80)]
 def run_robustness_table(beta_min=0.0, beta_max=8.0, beta_step=1.0,
                           diet_min=0.0, diet_max=1.0, diet_step=0.1,
                           num_runs=20, plot=False, results_dir=None, n_jobs=None):
-    results_dir = results_dir or f'paper_2/results/robustness_table_{strftime("%y%m%d_%H%M%S")}'
+    results_dir = results_dir or f'/results/robustness_table_{strftime("%y%m%d_%H%M%S")}'
     os.makedirs(results_dir, exist_ok=True)
     n_jobs = n_jobs or max(1, mp.cpu_count() // 2)
     print(f"Using {n_jobs} of {mp.cpu_count()} cores")
