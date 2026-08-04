@@ -1,9 +1,7 @@
-# paper
-
 Vectorized (NumPy-only) implementation of the health-taste-belief agent-based
 model, plus the calibration and analysis pipeline used for paper. All
 scripts read empirical data from `data/finaldf.csv` (via `helper.py` /
-`vector_model_feedback.py`) and write CSVs and PNAS-styled figures under
+`vector_model_feedback.py`) and write CSVs and figures under
 `paper_2/results/<script>_<timestamp>/`.
 
 Pipeline order (later stages import from earlier ones):
