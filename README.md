@@ -1,1 +1,1 @@
-# social-pseudocontingency
+In this GitHub you can find an agent-based model that uses Bayesian Inference Making to see how agents' health-taste beliefs change over time based on encountered foods.
