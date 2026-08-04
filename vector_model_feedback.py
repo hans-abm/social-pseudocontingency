@@ -37,10 +37,6 @@ class _DataCollector:
 
 
 class LearningModel:
-    """
-    Vectorized (NumPy-only) reimplementation of paper_2/model.py.
-    All N agents are processed as array operations per step — no Mesa, no per-agent loops.
-    """
 
     def __init__(
         self,

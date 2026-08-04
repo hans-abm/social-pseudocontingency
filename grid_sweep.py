@@ -420,4 +420,4 @@ if __name__ == '__main__':
         replot(sys.argv[1])
     else:
         #main()
-        replot('/Users/jiri/Code/ABM/health-taste-belief/paper_2/results/grid_sweep_260731_174422')
+        replot('/results/grid_sweep_260731_174422')

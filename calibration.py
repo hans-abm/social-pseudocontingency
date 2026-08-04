@@ -83,7 +83,7 @@ def run_logo_sweep(beta_min=4.0, beta_max=8.0, beta_step=1.0,
                     plot=True, results_dir=None, n_jobs=None):
     """
     diet_min/diet_max/diet_step/num_runs default to the same grid/fidelity as
-    paper_2/interventions.py's Stage 1 refined calibration (DIET_MIN,
+    /interventions.py's Stage 1 refined calibration (DIET_MIN,
     DIET_MAX, DIET_STEP, CALIBRATION_NUM_RUNS) — kept in sync intentionally so
     combined_sweep_logo (this file) and the band analysis are calibrated
     consistently.
@@ -105,7 +105,7 @@ def run_logo_sweep(beta_min=4.0, beta_max=8.0, beta_step=1.0,
     betas = _make_grid(beta_min, beta_max, beta_step)
     diets = _make_grid(diet_min, diet_max, diet_step)
     if results_dir is None:
-        results_dir = f'paper_2/results/beta_diet_sweep_{strftime("%y%m%d_%H%M%S")}'
+        results_dir = f'/results/beta_diet_sweep_{strftime("%y%m%d_%H%M%S")}'
     os.makedirs(results_dir, exist_ok=True)
 
     print(f"LOGO via joint grid sweep, beta {betas[0]}..{betas[-1]} (step {beta_step}), "

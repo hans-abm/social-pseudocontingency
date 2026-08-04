@@ -1,7 +1,7 @@
 """
 Structural-uncertainty analysis of `diet_feedback`.
 
-paper_2/beta_diet_sweep.py found beta pinned to 6.0 across every calibration
+/beta_diet_sweep.py found beta pinned to 6.0 across every calibration
 run, but diet_feedback sits in a fairly flat region of the fit (many values
 explain the static empirical belief distribution about equally well). This
 script:
@@ -10,7 +10,7 @@ script:
    more runs/cell) to characterize that flat region properly.
 2. Selects a "low KS" band — diet_feedback values within a relative tolerance
    of the best summed-KS fit.
-3. Reruns paper_2/grid_sweep.py's full intervention analysis at several
+3. Reruns /grid_sweep.py's full intervention analysis at several
    representative points spanning that band, and reports/plots RANGES
    (min-max) of intervention effect sizes and P_H^F threshold-crossings,
    instead of a single point estimate — showing how much the paper's
